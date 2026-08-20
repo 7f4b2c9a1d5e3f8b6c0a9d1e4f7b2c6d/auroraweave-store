@@ -1,0 +1,3 @@
+﻿binaries/*.apk
+*.apk
+.DS_Store

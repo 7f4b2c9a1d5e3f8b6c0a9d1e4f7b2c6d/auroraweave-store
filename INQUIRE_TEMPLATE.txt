@@ -1,0 +1,20 @@
+﻿Subject: AuroraWeave™ inquiry — materials licensing
+
+Hello,
+
+I am writing regarding AuroraWeave™ (structural / thermal / functional nanocomposite fabric platform) and related software field tools (ROS Station).
+
+We are interested in:
+[ ] Paid briefing
+[ ] Evaluation license
+[ ] Field / production license
+[ ] Exclusive option discussion
+
+Organization:
+Use case:
+Timeline:
+NDA required first? Yes/No
+
+Storefront: https://github.com/7f4b2c9a1d5e3f8b6c0a9d1e4f7b2c6d/auroraweave-store
+
+Regards,
