@@ -86,3 +86,8 @@ Phone: **+61 477 100 110**
 
 © Garth Murray. All rights reserved unless a written license says otherwise.  
 Public GitHub hosting is for **discoverability and sales**, not a grant of commercial rights.
+
+## Full product catalog
+
+See [CATALOG.md](CATALOG.md) — materials IP + device-extracted apps/frameworks (ROS Station, FieldDeck, Gnosis, Reality OS Mobile, Termux pack, documentary IP).
+
